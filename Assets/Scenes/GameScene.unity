@@ -12446,7 +12446,7 @@ MonoBehaviour:
     prefab: {fileID: 82693788913508124, guid: 7dc2228aa890cb5479ca553d8e3a78cb, type: 3}
     cost: 25
   spawnPoint: {fileID: 1733755792}
-  timeBetweenEnemies: 0.5
+  timeBetweenEnemies: 1
   maxEnemiesPerWave: 50
   playerWaveQueue: []
 --- !u!1 &1515927292
